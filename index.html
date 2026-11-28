@@ -149,7 +149,7 @@
     }
 
     .button.whatsapp { background: #25D366; }
-    .button.call { background: #34A853; } /* Botão de Ligar */
+    .button.call { background: #34A853; }
     .button.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
     .button.location { background: #4285F4; }
     .button.review { background: #F4B400; color: #1a1a1a; }
@@ -303,19 +303,24 @@
           <a class="button whatsapp" href="#" id="whatsappBtn">
             <i class="fab fa-whatsapp"></i> WhatsApp
           </a>
-          <!-- Novo botão Ligar -->
-          <a class="button call" href="tel:+558391057887">
+          
+          <!-- Link de Ligação corrigido com +55, DDD 83 e o nono dígito 9 -->
+          <a class="button call" href="tel:+5583991057887">
             <i class="fas fa-phone-alt"></i> Ligar
           </a>
+          
           <a class="button instagram" href="https://www.instagram.com/multicaroficina_?knvt=MWU5YXpxMDBrMWt2bw==" target="_blank">
             <i class="fab fa-instagram"></i> @multicaroficina_
           </a>
           <a class="button location" href="https://maps.app.goo.gl/uSAzru74GuP5VKFS8" target="_blank">
             <i class="fas fa-map-marker-alt"></i> Como Chegar
           </a>
-          <a class="button review" href="https://search.google.com/local/writereview?placeid=ChIJ86z0OuXnrAcRYUee72khAno" target="_blank">
+          
+          <!-- Link de Avaliação corrigido conforme seu teste -->
+          <a class="button review" href="https://search.google.com/local/writereview?placeid=ChIJpVhCTcLprAcR84-_2hHZbt0" target="_blank">
             <i class="fas fa-star"></i> Avaliar no Google ⭐
           </a>
+          
           <button class="button agendamento" id="agendamentoBtn">
             <i class="fas fa-calendar-check"></i> Agendar serviço
           </button>
@@ -406,8 +411,8 @@
 
   <script>
     (function(){
-      // Número atualizado (DDI 55 + DDD 83 + Número)
-      const WHATSAPP_NUM = "558391057887";
+      // Número com o 9º dígito adicionado (Padrão brasileiro para celular)
+      const WHATSAPP_NUM = "5583991057887";
 
       function openWhatsApp(message) {
         const encodedMsg = encodeURIComponent(message);
